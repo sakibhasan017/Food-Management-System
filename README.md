@@ -126,8 +126,8 @@ HungryHut is a modern, full-stack food ordering platform built to streamline the
 
 ## 🌐 Live Demo
 
-[Explore HungryHut on Vercel Frontend](https://hungry-hut-frontends.vercel.app/) <br>
-[Explore HungryHut on Vercel Admin](https://hungry-hut-admin.vercel.app/)
+[Explore HungryHut on Vercel Frontend](https://food-management-system-60.vercel.app/) <br>
+[Explore HungryHut on Vercel Admin](https://food-management-system-adm.vercel.app/)
 
 ---
 
